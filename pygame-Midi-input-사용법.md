@@ -31,7 +31,7 @@ data1은 기본적으로 36 ~ 96이지만, Oct-, Oct+, Trans의 영향을 받아
 data2는 누르는/떼는 세기로, 0 ~ 127의 정수 값을 가진다.
 
 ### 모드 휠, 노브, 슬라이더
-![wheels](https://github.com/1n1tial/puzzle_game/assets/104887990/56ffab39-0f4d-4228-8aa2-7e619ebd506c | width=100)
+![wheels](https://github.com/1n1tial/puzzle_game/assets/104887990/56ffab39-0f4d-4228-8aa2-7e619ebd506c)
 *위 사진의 오른쪽이 모드 휠로, 부드럽게 움직인다.*
 ![knobs and sliders](https://github.com/1n1tial/puzzle_game/assets/104887990/2d827fc7-3603-4dce-98a8-95f8614bdc8c)
 *위쪽이 노브, 아래쪽이 슬라이더*
@@ -51,7 +51,7 @@ data2는 조절하는 값으로, 0 ~ 127의 정수 값을 가진다. 모드 휠�
 노브는 계속 돌릴 수 있으나, data2의 범위를 벗어나는 쪽으로는 값을 바꿀 수 없다. (즉, 이벤트도 발생하지 않는다.)
 
 ### 피치 휠
-![wheels](https://github.com/1n1tial/puzzle_game/assets/104887990/56ffab39-0f4d-4228-8aa2-7e619ebd506c | width=100)
+![wheels](https://github.com/1n1tial/puzzle_game/assets/104887990/56ffab39-0f4d-4228-8aa2-7e619ebd506c)
 *위 사진의 왼쪽이 피치 휠이다.*
 
 탄성적으로 작동하는 휠로, 중앙으로 되돌아가려는 성질을 가진다. 이벤트는 마찬가지로 값이 변화할 때 발생한다.
