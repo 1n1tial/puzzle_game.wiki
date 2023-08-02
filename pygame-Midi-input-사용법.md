@@ -31,7 +31,7 @@ data1은 기본적으로 36 ~ 96이지만, Oct-, Oct+, Trans의 영향을 받아
 data2는 누르는/떼는 세기로, 0 ~ 127의 정수 값을 가진다.
 
 ### 모드 휠, 노브, 슬라이더
-![wheels](https://github.com/1n1tial/puzzle_game/assets/104887990/56ffab39-0f4d-4228-8aa2-7e619ebd506c){ width=50% }
+![wheels](https://github.com/1n1tial/puzzle_game/assets/104887990/56ffab39-0f4d-4228-8aa2-7e619ebd506c)
 *위 사진의 오른쪽이 모드 휠로, 부드럽게 움직인다.*
 ![knobs and sliders](https://github.com/1n1tial/puzzle_game/assets/104887990/2d827fc7-3603-4dce-98a8-95f8614bdc8c)
 *위쪽이 노브, 아래쪽이 슬라이더*
