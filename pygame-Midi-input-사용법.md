@@ -1,4 +1,4 @@
-(Arturia Keylab Essential 61)[https://www.cuonet.com/data/file/news/2035840190_sHr6WuGS_6683f6f637e99a2929c9d91533e57f3daed68486.png]
+[Arturia Keylab Essential 61](https://www.cuonet.com/data/file/news/2035840190_sHr6WuGS_6683f6f637e99a2929c9d91533e57f3daed68486.png)
 Arturia Keylab Essential 61 미디 키보드와 pygame을 연동하는 방법과 자세한 입력 형식을 서술한다.
 ## 주의사항
 Map Select가 DAW(2번)으로 되어 있지 않도록 한다. 해당 경우 노브나 슬라이더의 입력이 작동하지 않는다.
